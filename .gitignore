@@ -1,0 +1,16 @@
+# Builds & Distribution
+*.love
+*.exe
+*.zip
+*.tar.gz
+dist/
+build/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
